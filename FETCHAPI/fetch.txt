@@ -1,0 +1,20 @@
+-the fetch api(application programming interface) provides an interface for fetching(sending,receiving)resources.
+-it uses request and responses objects.
+-the fetch() method is used to fetch a resources(data).
+-let promise =fetch(url,[options])
+
+
+Understanding some terms
+--------------------------
+AJAX is a asynchronous JS and XML.
+JSON is javascript object notation.
+
+* json() method returns a second promise that resolves with the resolves with
+ the result of parsing the responsible bodybtext as JSON.(input is JSON , output is JS object).
+
+REQUEST & responses
+---------------------
+HTTP Verbs
+Response Status Code
+*HTTP response headers also contain deatils
+ about the response , suchas content type,HTTP status code etc

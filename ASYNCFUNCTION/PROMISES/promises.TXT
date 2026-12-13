@@ -1,0 +1,17 @@
+let promise = new promise((resolve,reject)=>{  //resolve and reject are two callback provided by js
+    .........
+})
+
+A js promise object can be:
+-pending : the result is undefined.
+-resolved:the result is a value(fullfiled)     resolve(reject)
+rejected:the result is an error object         reject(error)
+
+
+promises are used by using .then() and .catch().
+-promise.then(res)=>{
+    ...........
+}
+-promise.catch(err)=>{
+    .........
+}

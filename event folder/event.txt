@@ -1,0 +1,15 @@
+//syntax of event declare-
+
+node.element=()=>{
+ //handle here
+};
+
+//syntax of event object-
+node.event=(e)=>{   //here e can changeable beacuse it works like a variable but we called it as "event".
+    //handle here
+};
+e.target , e.type,e.clientX,e.clientY
+
+//syntax of eventlistner with callback function-
+node.addeventlistener("event",callback) ///here callback is a handler
+node.removeeventlistener("event",callback)
